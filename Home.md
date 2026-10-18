@@ -16,7 +16,7 @@ A aplicação utiliza Java e Spring Boot, com persistência de dados em MySQL e 
 
 ## Documentação por camada
 
-- [[Instalação e Execução](https://chatgpt.com/c/Instala%C3%A7%C3%A3o-e-Execu%C3%A7%C3%A3o)](Instalação-e-Execução)
+- [[Instalação e Execução](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Configura%C3%A7%C3%A3o-e-Seguran%C3%A7a)
 - [[Controllers](https://chatgpt.com/c/Controller)](Controller)
 - [[Services](https://chatgpt.com/c/Service)](Service)
 - [[Repositories](https://chatgpt.com/c/Repository)](Repository)
