@@ -16,15 +16,15 @@ A aplicação utiliza Java e Spring Boot, com persistência de dados em MySQL e 
 
 ## Documentação por camada
 
-- [[Instalação e Execução](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Configura%C3%A7%C3%A3o-e-Seguran%C3%A7a)
-- [[Controllers](https://chatgpt.com/c/Controller)](Controller)
+- [[Instalação e Execução]](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Instala%C3%A7%C3%A3o-e-Execu%C3%A7%C3%A3o)
+- [[Controllers](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Controller)](Controller)
 - [[Services](https://chatgpt.com/c/Service)](Service)
 - [[Repositories](https://chatgpt.com/c/Repository)](Repository)
-- [[Entities](https://chatgpt.com/c/Entity)](Entity)
-- [[DTOs](https://chatgpt.com/c/DTO)](DTO)
-- [[Mappers](https://chatgpt.com/c/Mapper)](Mapper)
-- [[Tratamento de Exceções](https://chatgpt.com/c/Exceptions)](Exceptions)
-- [[Configuração e Segurança](https://chatgpt.com/c/Configura%C3%A7%C3%A3o-e-Seguran%C3%A7a)](Configuração-e-Segurança)
+- [[Entities](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Entity)](Entity)
+- [[DTOs](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/DTO)](DTO)
+- [[Mappers](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Mapper)](Mapper)
+- [[Tratamento de Exceções](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Exceptions)](Exceptions)
+- [[Configuração e Segurança](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Configura%C3%A7%C3%A3o-e-Seguran%C3%A7a)
 
 ## Tecnologias
 
