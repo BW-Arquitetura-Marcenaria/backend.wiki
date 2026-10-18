@@ -24,7 +24,7 @@ A aplicação utiliza Java e Spring Boot, com persistência de dados em MySQL e 
 - [[DTOs](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/DTO)](DTO)
 - [[Mappers](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Mapper)](Mapper)
 - [[Tratamento de Exceções](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Exceptions)](Exceptions)
-- [[Configuração e Segurança](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Configura%C3%A7%C3%A3o-e-Seguran%C3%A7a)
+- [[Configuração e Segurança](https://github.com/BW-Arquitetura-Marcenaria/backend/wiki/Configura%C3%A7%C3%A3o-e-Seguran%C3%A7a)]
 
 ## Tecnologias
 
